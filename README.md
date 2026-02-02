@@ -19,7 +19,8 @@ Scythe IRL
 
 
 <p align="center">
-  <img src="https://i.postimg.cc/Xv7Wtc51/tumblr-7d4152e5dc53982224a5936809aea55c-d828fca9-2048.png" />
+  <img src="https://i.postimg.cc/8CM02K7H/IMG-4718.png" />
+</p> <img src="https://i.postimg.cc/TPtdBJh7/Screenshot-2026-02-02-at-4-58-30-AM.png"/>
 </p>
 
 
